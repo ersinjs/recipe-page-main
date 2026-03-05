@@ -1,0 +1,109 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    
+}
+body{
+    background-color: antiquewhite;
+}
+.head-title{
+    font-size: 2rem;
+    color: hsl(14, 45%, 36%);
+    margin-top: 2rem;
+}
+
+.container{
+    max-width: 844px;
+    width: 90%;
+    background-color: white;
+    margin: 40px auto;
+    padding: 40px;
+    border-radius: 40px;
+}
+@media (max-width: 375px) {
+    .container{
+        width: 100%;
+        margin: 0px;
+        padding: 20px;
+        border-radius: 0;
+    }
+}
+
+
+.omlette-picture{
+    width: 100%;
+    border-radius: 20px;
+}
+.taco-head-text{
+    font-size: 3rem;
+    margin-top: 2rem;
+}
+@media (max-width: 375px) {
+    .taco-head-text{
+        font-size: 2.5rem;
+    }
+}
+
+.head-p{
+    margin-top: 1.5rem;
+    color: gray;
+}
+.pre-time{
+    background-color: rgba(129, 87, 169, 0.073);
+    padding: 25px;
+    margin-top: 30px;
+    border-radius: 20px;
+}
+.pre-head{
+    color: purple;
+}
+.desc-ul{
+    margin: 18px;
+}
+li{
+    padding-left: 1.5rem;
+    margin-bottom: 15px;
+}
+.ing-container{
+    margin-top: 2rem;
+}
+
+
+
+.ing-ul{
+    margin: 18px;
+}
+.ing-ul li::marker{
+    color: hsl(14, 45%, 36%);
+}
+
+.line{
+    padding: 1px;
+    background-color: rgba(0, 0, 0, 0.108);
+    margin-top: 2rem;
+}
+
+
+.ins-ol{
+    margin: 18px;
+}
+.ins-ol li::marker{
+    color: hsl(14, 45%, 36%);
+}
+.nut-container{
+    margin-top: 2rem;
+}
+.nut-p{
+    margin-bottom: 2rem;
+}
+
+.nutrition-row{
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 20px;
+    border-bottom: 1px solid #eeeeee;
+
+}
+.value{
+    color: hsl(14, 45%, 36%);
+}
